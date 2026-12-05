@@ -4,7 +4,7 @@ A computer vision system that watches a guitarist's fretting hand through a webc
 
 It uses **MediaPipe** to track 21 hand landmarks, turns them into a 42-number feature vector, and classifies the frame with a **Random Forest** trained on a custom dataset our team collected.
 
-**Final-year capstone project, B.Tech Computer Science, MIT-WPU.** Original team repository: [Nimath9/Capstone_project](https://github.com/Nimath9/Capstone_project).
+**Final-year capstone project, B.Tech Computer Science, MIT-WPU.** .
 
 ---
 
